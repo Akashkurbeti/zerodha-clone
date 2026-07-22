@@ -7,3 +7,20 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.nav-item{
+margin-left: 30px;
+}
+.aTags{
+  text-decoration: none;
+    color: #6c757d;
+     font-size:15px;
+     display: inline-block;
+     margin-bottom: 15px;
+    
+  
+}
+.footer-container{
+   max-width: 1100px;
+    margin: 0 auto;
+}
