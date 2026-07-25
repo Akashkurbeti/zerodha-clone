@@ -1,48 +1,49 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function NavBar() {
   return (
     <div>
       <nav class="navbar navbar-expand-lg bg-body-tertiary">
         <div class="container">
-          <a class="navbar-brand" href="#">
+          <Link class="navbar-brand" to="/">
             <img src="/images/images/logo.svg" alt="logo" style={{width:"20%"}}/>
-          </a>
+          </Link>
           
             <form class="d-flex" role="search"> 
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
             
             <ul class="navbar-nav mb-lg-0">
                 <li class="nav-item">
-                <a class="nav-link " aria-current="page" href="#">
+                <Link class="nav-link " aria-current="page" to="/signup">
                   SignUp
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link " aria-current="page" href="#">
+                <Link class="nav-link " aria-current="page" to="/about">
                   About
-                </a>
+                </Link>
               </li>
                 
               <li class="nav-item">
-                <a class="nav-link " aria-current="page" href="#">
+                <Link class="nav-link " aria-current="page" to="/">
                   Home
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link " aria-current="page" href="#">
+                <Link class="nav-link " aria-current="page" to="/product">
                   Product
-                </a>
+                </Link>
               </li>
               <li class="nav-item dropdown">
-                <a class="nav-link " aria-current="page">
+                <Link class="nav-link " aria-current="page" to="/pricing">
                   Pricing
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link " aria-current="page">
+                <Link class="nav-link " aria-current="page" to="/support">
                   Support
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
                 <a class="nav-link " aria-current="page">

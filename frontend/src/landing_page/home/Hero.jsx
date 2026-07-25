@@ -5,7 +5,7 @@ function Hero() {
     <div className="container p-5">
       <div className="row text-center">
         <img
-          src="/images/images/HomeHero.png"
+          src="/images/images/homeHero.png"
           alt="Hero img"
           className="mb-5"
         />

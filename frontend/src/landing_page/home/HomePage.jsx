@@ -12,7 +12,7 @@ import Awards from './Awards';
 function HomePage() {
     return (  
         <>
-        <NavBar/>
+       
         <Hero/>
         <Awards/>
         
@@ -20,7 +20,7 @@ function HomePage() {
         <Education/> 
         
         <OpenAccount/>
-        <Footer/>
+        
           
 
         </>
