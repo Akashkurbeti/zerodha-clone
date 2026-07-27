@@ -14,7 +14,7 @@ function Hero() {
           <p className="text-muted">All equity delivery investments (NSE, BSE), are absolutely free — ₹ 0 brokerage. </p>
         </div>
         <div  className="col-lg-4">
-          <img className="img-fluid "style={{width:"70%"}}src="/images/images/pricingEquity.svg" alt="" />
+          <img className="img-fluid "style={{width:"70%"}}src="/images/images/intraday.svg" alt="" />
           <h2 className="py-3"> Intraday and F&O trades</h2>
           <p className="text-muted">Flat ₹ 20 or 0.03% (whichever is lower) per executed order on intraday trades across equity, currency, and commodity trades. Flat ₹20 on all option trades. </p>
         </div>

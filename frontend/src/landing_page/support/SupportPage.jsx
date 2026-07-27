@@ -1,7 +1,10 @@
 import React from 'react';
+import CreateTicket from './CreateTicket';
 function SupportPage() {
     return (  
-        <div>SupportPage</div>
+        <div>
+            <CreateTicket/>
+        </div>
     );
 }
 
