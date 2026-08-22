@@ -1,9 +1,13 @@
 # Frontend
-frontend/node_modules
-frontend/dist
+frontend/node_modules/
+frontend/dist/
+
+# Dashboard
+dashboard/node_modules/
+dashboard/dist/
 
 # Backend
-backend/node_modules
+backend/node_modules/
 backend/.env
 
 # Logs
